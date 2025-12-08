@@ -1,0 +1,158 @@
+.main-content {
+    min-height: calc(100vh - 90px);
+}
+
+/* search  */
+.search-container {
+    display: flex;
+    justify-content: flex-end;
+    padding: 30px 50px 20px;
+}
+
+.search-bar {
+    display: flex;
+    width: 350px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 15px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-bar button:hover {
+    background-color: #333333;
+}
+
+/* page title */
+.page-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #000000;
+    margin: 30px 0 50px;
+}
+
+/* menu*/
+.menu-container {
+    display: flex;
+    padding: 0 50px 50px;
+    gap: 40px;
+}
+
+/* filters  */
+.filters-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.filter-group {
+    margin-bottom: 35px;
+}
+
+.filter-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.filter-option input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.filter-option span {
+    font-size: 14px;
+    color: #333333;
+}
+
+/* menu grid */
+.menu-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.menu-item-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+.menu-item-card:hover {
+transform: translateY(-5px);
+}
+.menu-item-image {
+width: 100%;
+height: 250px;
+object-fit: cover;
+}
+.menu-item-info {
+padding: 20px 20px 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.menu-item-name {
+font-size: 18px;
+font-weight: bold;
+color: #000000;
+}
+.menu-item-rating {
+display: flex;
+align-items: center;
+gap: 5px;
+}
+.rating-star {
+color: #FFD700;
+font-size: 18px;
+}
+.rating-value {
+font-size: 16px;
+color: #000000;
+font-weight: 600;
+}
+.menu-item-price {
+padding: 0 20px 20px;
+font-size: 16px;
+color: #000000;
+font-weight: 600;
+}
+.empty-state {
+grid-column: 1 / -1;
+text-align: center;
+padding: 60px 20px;
+color: #666666;
+}
