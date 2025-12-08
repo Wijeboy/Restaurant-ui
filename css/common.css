@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/*navigation bar */
+.navbar {
+    background-color: #000000;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #cccccc;
+}
+
+/* footer */
+.footer {
+    background-color: #000000;
+    padding: 40px 50px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+/* footer left section */
+.footer-brand {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff0000;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.copyright-text {
+    font-size: 10px;
+    color: #ffffff;
+}
+
+/* footer middle section */
+.footer-section.middle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-title {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.footer-section.middle a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-section.middle a:hover {
+    color: #cccccc;
+}
+
+/* footer right section */
+.footer-section.right {
+    text-align: right;
+}
+
+.email-subscribe {
+    display: flex;
+    margin-top: 15px;
+}
+
+.email-subscribe input {
+    flex: 1;
+    padding: 10px 15px;
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+}
+
+.email-subscribe input::placeholder {
+    color: #666666;
+}
+
+.email-subscribe button {
+    padding: 10px 20px;
+    background-color: #808080;
+    color: #000000;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.email-subscribe button:hover {
+    background-color: #666666;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Plate - Menu</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <!-- navigation bar -->
+    <nav class="navbar">
+        <img src="images/logo (2).png" alt="Hot Plate Logo" class="nav-logo">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="main-content">
+        <!-- search  -->
+        <div class="search-container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search">
+                <button id="searchBtn">Search</button>
+            </div>
+        </div>
+
+        
+        <h1 class="page-title">Indulge in Something Delicious</h1>
+
+    
+        <div class="menu-container">
+            <!-- filters  -->
+            <div class="filters-sidebar">
+                <div class="filter-group">
+                    <h3 class="filter-title">Category</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" value="curries" class="filter-checkbox" data-filter="category">
+                            <span>Curries/Side Dishes</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="rice" class="filter-checkbox" data-filter="category">
+                            <span>Rice</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="noodles" class="filter-checkbox" data-filter="category">
+                            <span>Noodles</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="pasta" class="filter-checkbox" data-filter="category">
+                            <span>Pasta</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="cake" class="filter-checkbox" data-filter="category">
+                            <span>Cake</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="sandwiches" class="filter-checkbox" data-filter="category">
+                            <span>Sandwiches</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="desserts" class="filter-checkbox" data-filter="category">
+                            <span>Desserts</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Spice Level</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" value="mild" class="filter-checkbox" data-filter="spice">
+                            <span>🌶️ Mild</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="medium" class="filter-checkbox" data-filter="spice">
+                            <span>🌶️🌶️ Medium</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="spicy" class="filter-checkbox" data-filter="spice">
+                            <span>🌶️🌶️🌶️🌶️ Spicy</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-title">Price</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" value="3-8" class="filter-checkbox" data-filter="price">
+                            <span>$3-$8</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="8-12" class="filter-checkbox" data-filter="price">
+                            <span>$8-$12</span>
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="12-15" class="filter-checkbox" data-filter="price">
+                            <span>$12-$15</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        
+            <div class="menu-grid" id="menuGrid">
+                <!-- menu items will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-section">
+            <h2 class="footer-brand">Hot Plate.</h2>
+            <div class="social-icons">
+                <img src="images/facebook-icon.webp" alt="Facebook" class="social-icon">
+                <img src="images/twitter-icon.png" alt="Twitter" class="social-icon">
+                <img src="images/instagram-icon.jpg" alt="Instagram" class="social-icon">
+            </div>
+            <p class="copyright-text">Copyright 2025 © Hot Plate.com - All rights Reserved</p>
+        </div>
+
+        <div class="footer-section middle">
+            <h3 class="footer-title">Company</h3>
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-section right">
+            <h3 class="footer-title">Get In Touch</h3>
+            <div class="email-subscribe">
+                <input type="email" placeholder="Enter your email">
+                <button>Submit</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>
